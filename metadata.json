@@ -1,0 +1,7 @@
+{
+  "name": "PESV Master 360",
+  "description": "Sistema integral de gestión para el Plan Estratégico de Seguridad Vial (PESV) basado en la Resolución 20223040040595, con autodiagnóstico, gestión de riesgos e indicadores.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
